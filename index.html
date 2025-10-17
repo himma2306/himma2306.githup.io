@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sekolah Harapan Bangsa - Lingkungan Pendidikan Inovatif</title>
+    <!-- Memuat Tailwind CSS untuk styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Mengatur font Inter sebagai default (Tailwind default) */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc; /* Latar belakang sangat terang */
+        }
+        /* Styling untuk transisi halus pada hover */
+        .transition-ease {
+            transition: all 0.3s ease;
+        }
+        /* Custom gradient hijau untuk tombol dan elemen utama */
+        .btn-primary {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%); /* emerald-500 ke emerald-600 */
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+            box-shadow: 0 6px 20px rgba(5, 150, 105, 0.6);
+            transform: translateY(-2px);
+        }
+        /* Warna hijau muda yang mendominasi untuk aesthetic yang segar */
+        .bg-light-green {
+            background-color: #ecfdf5; /* emerald-50 */
+        }
+        .text-main-green {
+            color: #059669; /* emerald-600 */
+        }
+        .border-main-green {
+            border-color: #10b981; /* emerald-500 */
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navbar/Header (Menggunakan warna putih/hijau gelap) -->
+    <header class="shadow-lg sticky top-0 z-50 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4 md:justify-start md:space-x-10">
+                <!-- Logo Sekolah -->
+                <div class="flex justify-start lg:w-0 lg:flex-1">
+                    <a href="#" class="flex items-center space-x-2">
+                        <!-- Simbol daun/lingkaran hijau untuk logo aesthetic -->
+                        <div class="text-3xl font-extrabold text-main-green">S.H.B</div>
+                        <span class="text-xl font-semibold text-gray-800 hidden sm:inline">Sekolah Harapan Bangsa</span>
+                    </a>
+                </div>
+
+                <!-- Navigasi Utama -->
+                <nav class="hidden md:flex space-x-10">
+                    <a href="#beranda" class="text-base font-medium text-gray-700 hover:text-main-green transition-ease">Beranda</a>
+                    <a href="#profil" class="text-base font-medium text-gray-700 hover:text-main-green transition-ease">Profil</a>
+                    <a href="#akademik" class="text-base font-medium text-gray-700 hover:text-main-green transition-ease">Akademik</a>
+                    <a href="#fasilitas" class="text-base font-medium text-gray-700 hover:text-main-green transition-ease">Fasilitas</a>
+                    <a href="#kontak" class="text-base font-medium text-gray-700 hover:text-main-green transition-ease">Kontak</a>
+                </nav>
+
+                <!-- Tombol Aksi (Daftar) -->
+                <div class="hidden md:flex items-center justify-end md:flex-1 lg:w-0">
+                    <button id="cta-button-desktop" class="ml-8 whitespace-nowrap inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-full shadow-lg text-base font-medium text-white btn-primary transition-ease">
+                        Daftar Sekarang
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section (Beranda) -->
+        <section id="beranda" class="bg-light-green py-20 sm:py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between">
+                <!-- Konten Kiri (Teks) -->
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-5xl sm:text-6xl font-extrabold leading-tight tracking-tight text-gray-900">
+                        Mewujudkan Generasi Unggul dan Berbudaya
+                    </h1>
+                    <p class="mt-4 text-xl text-gray-600">
+                        Lingkungan belajar yang inspiratif, inovatif, dan berfokus pada perkembangan karakter siswa seutuhnya.
+                    </p>
+                    <div class="mt-8 space-x-4">
+                        <button class="btn-primary inline-flex items-center justify-center px-6 py-3 border border-transparent rounded-full text-base font-medium text-white transition-ease">
+                            Pelajari Lebih Lanjut
+                        </button>
+                        <a href="#akademik" class="inline-flex items-center text-base font-medium text-main-green hover:text-emerald-700 transition-ease p-3 rounded-full hover:bg-emerald-100">
+                            Lihat Program Kami →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Konten Kanan (Ilustrasi/Gambar Placeholder) -->
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="bg-emerald-200 border-8 border-white rounded-[3rem] shadow-2xl p-6 w-full max-w-sm md:max-w-md aspect-square flex items-center justify-center text-center text-emerald-800 font-bold text-2xl">
+                        
+                        <p class="mt-4">Ilustrasi Pendidikan Aesthetic</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Profil Sekolah (Visi Misi) -->
+        <section id="profil" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-base text-main-green font-semibold tracking-wide uppercase">Profil Kami</h2>
+                    <p class="mt-2 text-3xl sm:text-4xl font-extrabold text-gray-900">Visi & Misi Pendidikan Masa Depan</p>
+                </div>
+
+                <div class="mt-12 grid grid-cols-1 gap-10 md:grid-cols-3">
+                    <!-- Kartu Visi -->
+                    <div class="p-8 bg-emerald-50 rounded-2xl shadow-xl transition-ease hover:shadow-2xl hover:scale-[1.02] border-t-4 border-main-green">
+                        <div class="text-4xl text-main-green mb-4">🌱</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Visi Kami</h3>
+                        <p class="text-gray-600">Menjadi sekolah unggulan yang menghasilkan lulusan berkarakter, berwawasan global, dan memiliki kepedulian tinggi terhadap lingkungan.</p>
+                    </div>
+
+                    <!-- Kartu Misi 1 -->
+                    <div class="p-8 bg-emerald-50 rounded-2xl shadow-xl transition-ease hover:shadow-2xl hover:scale-[1.02] border-t-4 border-main-green">
+                        <div class="text-4xl text-main-green mb-4">💡</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Inovasi Pembelajaran</h3>
+                        <p class="text-gray-600">Mengimplementasikan kurikulum inovatif berbasis proyek yang memicu kreativitas dan kemampuan berpikir kritis siswa.</p>
+                    </div>
+
+                    <!-- Kartu Misi 2 -->
+                    <div class="p-8 bg-emerald-50 rounded-2xl shadow-xl transition-ease hover:shadow-2xl hover:scale-[1.02] border-t-4 border-main-green">
+                        <div class="text-4xl text-main-green mb-4">🧑‍🎓</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Pengembangan Karakter</h3>
+                        <p class="text-gray-600">Menciptakan lingkungan yang mendukung pertumbuhan etika, integritas, dan rasa tanggung jawab sosial pada setiap siswa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Akademik & Program Unggulan -->
+        <section id="akademik" class="py-20 bg-light-green">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-base text-main-green font-semibold tracking-wide uppercase">Akademik</h2>
+                    <p class="mt-2 text-3xl sm:text-4xl font-extrabold text-gray-900">Program Pembelajaran Inti Kami</p>
+                </div>
+
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Kartu Program 1 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-ease hover:shadow-xl">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-main-green mb-3">Sains & Teknologi</h3>
+                            <p class="text-gray-600">Fokus pada robotika, *coding*, dan penelitian ilmiah untuk mempersiapkan siswa menghadapi era digital.</p>
+                        </div>
+                        <div class="bg-emerald-100 p-6 text-right">
+                             <a href="#" class="font-semibold text-main-green hover:text-emerald-700">Detail Program →</a>
+                        </div>
+                    </div>
+
+                    <!-- Kartu Program 2 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-ease hover:shadow-xl">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-main-green mb-3">Bahasa Asing Intensif</h3>
+                            <p class="text-gray-600">Kelas mendalam untuk Bahasa Inggris, Mandarin, dan Jepang dengan penutur asli yang berpengalaman.</p>
+                        </div>
+                        <div class="bg-emerald-100 p-6 text-right">
+                             <a href="#" class="font-semibold text-main-green hover:text-emerald-700">Detail Program →</a>
+                        </div>
+                    </div>
+
+                    <!-- Kartu Program 3 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-ease hover:shadow-xl">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-main-green mb-3">Seni & Kreativitas</h3>
+                            <p class="text-gray-600">Pengembangan bakat di bidang musik, tari, seni rupa, dan teater dengan fasilitas studio modern.</p>
+                        </div>
+                        <div class="bg-emerald-100 p-6 text-right">
+                             <a href="#" class="font-semibold text-main-green hover:text-emerald-700">Detail Program →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Fasilitas Unggulan -->
+        <section id="fasilitas" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-base text-main-green font-semibold tracking-wide uppercase">Fasilitas</h2>
+                    <p class="mt-2 text-3xl sm:text-4xl font-extrabold text-gray-900">Lingkungan Belajar yang Mendukung</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Fasilitas 1: Perpustakaan -->
+                    <div class="relative overflow-hidden rounded-xl shadow-md group border-2 border-transparent hover:border-main-green transition-ease">
+                        <img src="https://placehold.co/600x400/10b981/ffffff?text=Perpustakaan" alt="Perpustakaan Modern" class="w-full h-48 object-cover group-hover:scale-105 transition-all duration-500">
+                        <div class="p-4 bg-white">
+                            <h4 class="text-lg font-bold text-gray-900">Perpustakaan Digital</h4>
+                            <p class="text-sm text-gray-500">Akses ke ribuan e-book dan jurnal.</p>
+                        </div>
+                    </div>
+                    <!-- Fasilitas 2: Laboratorium -->
+                    <div class="relative overflow-hidden rounded-xl shadow-md group border-2 border-transparent hover:border-main-green transition-ease">
+                        <img src="https://placehold.co/600x400/059669/ffffff?text=Laboratorium" alt="Laboratorium Sains" class="w-full h-48 object-cover group-hover:scale-105 transition-all duration-500">
+                        <div class="p-4 bg-white">
+                            <h4 class="text-lg font-bold text-gray-900">Lab Sains Terkini</h4>
+                            <p class="text-sm text-gray-500">Dilengkapi alat praktikum standar industri.</p>
+                        </div>
+                    </div>
+                    <!-- Fasilitas 3: Lapangan Olahraga -->
+                    <div class="relative overflow-hidden rounded-xl shadow-md group border-2 border-transparent hover:border-main-green transition-ease">
+                        <img src="https://placehold.co/600x400/10b981/ffffff?text=Lapangan+Olah+Raga" alt="Lapangan Olahraga" class="w-full h-48 object-cover group-hover:scale-105 transition-all duration-500">
+                        <div class="p-4 bg-white">
+                            <h4 class="text-lg font-bold text-gray-900">Sarana Olahraga Lengkap</h4>
+                            <p class="text-sm text-gray-500">Futsal, basket, bulutangkis dengan tribun.</p>
+                        </div>
+                    </div>
+                    <!-- Fasilitas 4: Ruang Kreativitas -->
+                    <div class="relative overflow-hidden rounded-xl shadow-md group border-2 border-transparent hover:border-main-green transition-ease">
+                        <img src="https://placehold.co/600x400/059669/ffffff?text=Studio+Seni" alt="Studio Seni Musik" class="w-full h-48 object-cover group-hover:scale-105 transition-all duration-500">
+                        <div class="p-4 bg-white">
+                            <h4 class="text-lg font-bold text-gray-900">Studio Seni & Musik</h4>
+                            <p class="text-sm text-gray-500">Tempat ideal untuk eksplorasi artistik.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Bagian Kontak dan Panggilan Aksi Akhir -->
+        <section id="kontak" class="py-20 bg-emerald-700">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-extrabold text-white">Siap Bergabung dengan Kami?</h2>
+                <p class="mt-4 text-xl text-emerald-200">Wujudkan potensi terbaik putra-putri Anda dalam lingkungan yang positif dan mendukung.</p>
+                <div class="mt-8">
+                    <button class="bg-white text-emerald-700 font-bold py-3 px-8 rounded-full shadow-2xl hover:bg-emerald-50 transition-ease text-lg">
+                        Hubungi Kami Sekarang
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer (Hijau gelap) -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 border-b border-gray-700 pb-8 mb-8">
+                <!-- Kolom 1: Logo & Alamat -->
+                <div>
+                    <h3 class="text-2xl font-bold text-main-green mb-4">S.H.B</h3>
+                    <p class="text-sm text-gray-400">Jl. Pendidikan No. 10, Kota Hijau, 12345</p>
+                    <p class="text-sm text-gray-400 mt-2">Telp: (021) 876-5432</p>
+                    <p class="text-sm text-gray-400">Email: info@harapanbangsa.sch.id</p>
+                </div>
+
+                <!-- Kolom 2: Link Cepat -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-emerald-300">Informasi</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#profil" class="text-gray-400 hover:text-white transition-ease text-sm">Tentang Kami</a></li>
+                        <li><a href="#akademik" class="text-gray-400 hover:text-white transition-ease text-sm">Program Studi</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-ease text-sm">Pendaftaran</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-ease text-sm">Berita Terbaru</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Sosial Media -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-emerald-300">Ikuti Kami</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-main-green transition-ease text-xl">📘</a> <!-- Facebook -->
+                        <a href="#" class="text-gray-400 hover:text-main-green transition-ease text-xl">📸</a> <!-- Instagram -->
+                        <a href="#" class="text-gray-400 hover:text-main-green transition-ease text-xl">🐦</a> <!-- Twitter -->
+                        <a href="#" class="text-gray-400 hover:text-main-green transition-ease text-xl">▶️</a> <!-- Youtube -->
+                    </div>
+                </div>
+
+                <!-- Kolom 4: Peta Lokasi (Placeholder) -->
+                <div class="col-span-2 md:col-span-1">
+                    <h4 class="text-lg font-semibold mb-4 text-emerald-300">Lokasi Kami</h4>
+                    <div class="w-full h-32 bg-gray-700 rounded-lg flex items-center justify-center text-sm text-gray-400">
+                        Peta Lokasi Sekolah [Image of A map pin icon]
+                    </div>
+                </div>
+
+            </div>
+            <div class="text-center text-sm text-gray-500">
+                &copy; 2024 Sekolah Harapan Bangsa. Hak Cipta Dilindungi.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript sederhana untuk navigasi smooth scroll -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Fungsi untuk smooth scroll
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // Simulasi aksi tombol Daftar Sekarang (CTA)
+            document.getElementById('cta-button-desktop').addEventListener('click', () => {
+                // Gunakan kotak pesan kustom (BUKAN alert())
+                showCustomMessage("Terima kasih! Halaman Pendaftaran sedang disiapkan. Silakan hubungi kami melalui kontak di bawah.", 'bg-main-green');
+            });
+
+            // Fungsi untuk menampilkan pesan kustom (menggantikan alert)
+            function showCustomMessage(message, bgColorClass) {
+                const messageBox = document.createElement('div');
+                messageBox.className = `${bgColorClass} fixed bottom-5 right-5 z-50 p-4 rounded-lg shadow-2xl text-white max-w-sm transition-all duration-500 transform translate-x-full opacity-0`;
+                messageBox.innerHTML = `<p class="font-semibold">${message}</p>`;
+                document.body.appendChild(messageBox);
+
+                // Animasi masuk
+                setTimeout(() => {
+                    messageBox.classList.remove('translate-x-full', 'opacity-0');
+                    messageBox.classList.add('translate-x-0', 'opacity-100');
+                }, 50);
+
+                // Animasi keluar
+                setTimeout(() => {
+                    messageBox.classList.remove('translate-x-0', 'opacity-100');
+                    messageBox.classList.add('translate-x-full', 'opacity-0');
+                    messageBox.addEventListener('transitionend', () => messageBox.remove());
+                      
